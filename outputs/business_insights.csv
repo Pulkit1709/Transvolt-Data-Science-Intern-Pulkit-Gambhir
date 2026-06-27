@@ -1,0 +1,8 @@
+supermarket,sku,mean_demand,std_demand,min_demand,max_demand,cv,weekly_seasonality_strength,stockout_proxy_days_pct,promotion_uplift_pct,insight,rationale
+DailyNeeds,Organic Milk,102.58182648401826,26.883241906842706,19.4,485.0,0.2620663213774126,0.08174082408912643,5.0228310502283104,4.201109744806941,Hardest to forecast,Highest coefficient of variation
+DailyNeeds,,,,,,0.1954995814263658,,,,Highest supermarket volatility,Highest average SKU CV
+FreshMart,Free Range Eggs,62.39159817351599,14.73988828848216,11.8,295.0,0.23624796799545605,0.09696995135871596,5.47945205479452,11.416431259698623,Strongest SKU seasonality,Largest weekday mean spread
+GreenBasket,Organic Milk,52.28949771689498,9.281355894308593,10.0,250.0,0.1774994272188188,0.04993975655423164,7.214611872146119,12.846603028077897,Most promotion-sensitive,Largest estimated promo uplift
+FreshMart,Whole Wheat Bread,55.56082191780822,7.102410116858543,10.6,265.0,0.12783126440003395,0.057860512200752,6.4840182648401825,12.08885610025401,Most stable demand,Lowest coefficient of variation
+GreenBasket,Organic Milk,52.28949771689498,9.281355894308593,10.0,250.0,0.1774994272188188,0.04993975655423164,7.214611872146119,12.846603028077897,Likely stock-out watchlist,Most days at or below 5th percentile
+DailyNeeds,Organic Milk,102.58182648401826,26.883241906842706,19.4,485.0,0.2620663213774126,0.08174082408912643,5.0228310502283104,4.201109744806941,Overproduction watchlist,Volatile demand needs wider forecast intervals

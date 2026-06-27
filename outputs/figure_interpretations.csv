@@ -1,0 +1,24 @@
+figure,title,interpretation
+01_overall_demand.png,Overall demand over time,"Total demand is stable enough for daily planning, with visible recurring weekly and annual movement captured by the rolling average."
+02_demand_by_supermarket.png,Demand by Supermarket,"Supermarket lines separate structural demand levels from short-term noise, making planning ownership visible."
+03_demand_by_sku.png,Demand by SKU,"Sku lines separate structural demand levels from short-term noise, making planning ownership visible."
+04_demand_by_store_sku.png,Demand by supermarket-SKU,"The nine operational planning series have different baselines and variability, so aggregate accuracy alone would hide replenishment risk."
+05_moving_average_7.png,7-day moving average,The 7-day average smooths operational noise and shows the demand signal available at planning cadence.
+05_moving_average_14.png,14-day moving average,The 14-day average smooths operational noise and shows the demand signal available at planning cadence.
+05_moving_average_28.png,28-day moving average,The 28-day average smooths operational noise and shows the demand signal available at planning cadence.
+05_moving_average_56.png,56-day moving average,The 56-day average smooths operational noise and shows the demand signal available at planning cadence.
+06_weekly_seasonality.png,Weekly seasonality,Weekday effects quantify recurring ordering patterns that should be embedded in replenishment rules.
+07_monthly_seasonality.png,Monthly seasonality,Monthly means reveal annual seasonality and help production teams pre-build inventory for predictable demand lift.
+08_yearly_seasonality.png,Yearly seasonality,"Year totals show whether long-run demand is expanding, contracting, or approximately stable."
+09_weekday_weekend.png,Weekday vs weekend,"Weekend demand differences inform labor, ordering cutoffs, and safety-stock policies."
+10_distributions_boxplots.png,Demand distributions,"Distribution and boxplot views identify skew, spread, and outlier risk by product family."
+11_promotion_uplift.png,Promotion uplift,Promotion effects are directional because only 15 events exist; the estimated lift still helps prioritize post-promotion inventory checks.
+12_acf_pacf.png,ACF and PACF,Strong weekly lags validate including 7-day multiples and seasonal naive baselines.
+13_correlation_matrix.png,Correlation matrix,"Simple calendar correlations are modest individually, so lagged demand history and nonlinear models are needed."
+14_calendar_heatmap.png,Calendar heatmap,The heatmap reveals local demand spikes and troughs that are easier to miss in line charts.
+15_lag_plot.png,Lag plot,The positive lag relationship confirms demand persistence and the value of weekly lag features.
+16_rolling_std.png,Rolling standard deviation,Volatility changes over time identify periods where fixed safety-stock policies may underperform.
+17_stl_decomposition.png,STL decomposition,"STL separates trend, weekly seasonality, and residual variation for operational interpretation."
+18_yearly_decomposition.png,Trend decomposition,Yearly decomposition highlights the longer seasonal cycle beyond weekday repetition.
+19_actual_vs_predicted.png,Actual vs predicted,"The best model tracks aggregate validation demand closely, while residuals flag where SKU-store exceptions need monitoring."
+20_forecast_uncertainty.png,Forecast uncertainty,Prediction intervals communicate planning risk rather than a false single-number certainty.

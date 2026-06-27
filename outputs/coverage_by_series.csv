@@ -1,0 +1,10 @@
+supermarket,sku,start_date,end_date,observed_days,expected_days,missing_days,continuous_daily_coverage
+DailyNeeds,Free Range Eggs,2019-01-01,2021-12-30,1095,1095,0,True
+DailyNeeds,Organic Milk,2019-01-01,2021-12-30,1095,1095,0,True
+DailyNeeds,Whole Wheat Bread,2019-01-01,2021-12-30,1095,1095,0,True
+FreshMart,Free Range Eggs,2019-01-01,2021-12-30,1095,1095,0,True
+FreshMart,Organic Milk,2019-01-01,2021-12-30,1095,1095,0,True
+FreshMart,Whole Wheat Bread,2019-01-01,2021-12-30,1095,1095,0,True
+GreenBasket,Free Range Eggs,2019-01-01,2021-12-30,1095,1095,0,True
+GreenBasket,Organic Milk,2019-01-01,2021-12-30,1095,1095,0,True
+GreenBasket,Whole Wheat Bread,2019-01-01,2021-12-30,1095,1095,0,True

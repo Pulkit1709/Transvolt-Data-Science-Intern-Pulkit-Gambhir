@@ -1,0 +1,18 @@
+{
+  "best_model": "Seasonal Naive",
+  "generated_files": {
+    "forecast": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\outputs\\forecast.csv",
+    "model_comparison": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\outputs\\model_comparison.csv",
+    "evaluation_metrics": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\outputs\\evaluation_metrics_by_fold.csv",
+    "feature_importance": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\outputs\\feature_importance.csv",
+    "executive_pdf": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\reports\\Executive_Summary.pdf",
+    "notebook": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\notebooks\\Demand_Forecasting_Case_Study.ipynb",
+    "readme": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\README.md",
+    "requirements": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\requirements.txt",
+    "executive_markdown": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\reports\\Executive_Summary.md"
+  },
+  "source_files": {
+    "demand": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\data\\demand.csv",
+    "promotions": "C:\\Users\\Lenovo\\OneDrive\\Documents\\Transvolt assissgnment\\data\\promotions.csv"
+  }
+}

@@ -1,0 +1,1118 @@
+date,supermarket,sku,demand_raw,imputed_demand
+2019-01-05,DailyNeeds,Free Range Eggs,,66.5
+2019-01-21,DailyNeeds,Free Range Eggs,,64.66666666666667
+2019-01-22,DailyNeeds,Free Range Eggs,,66.33333333333333
+2019-01-26,DailyNeeds,Free Range Eggs,,66.0
+2019-01-29,DailyNeeds,Free Range Eggs,,65.5
+2019-02-14,DailyNeeds,Free Range Eggs,,67.0
+2019-02-18,DailyNeeds,Free Range Eggs,,67.5
+2019-03-26,DailyNeeds,Free Range Eggs,,68.0
+2019-04-15,DailyNeeds,Free Range Eggs,,67.5
+2019-04-24,DailyNeeds,Free Range Eggs,,71.0
+2019-04-26,DailyNeeds,Free Range Eggs,,70.0
+2019-04-29,DailyNeeds,Free Range Eggs,,70.0
+2019-05-07,DailyNeeds,Free Range Eggs,,70.33333333333333
+2019-05-08,DailyNeeds,Free Range Eggs,,71.66666666666667
+2019-05-17,DailyNeeds,Free Range Eggs,,69.66666666666667
+2019-05-18,DailyNeeds,Free Range Eggs,,68.33333333333333
+2019-05-22,DailyNeeds,Free Range Eggs,,71.0
+2019-05-24,DailyNeeds,Free Range Eggs,,70.5
+2019-05-31,DailyNeeds,Free Range Eggs,,69.5
+2019-06-09,DailyNeeds,Free Range Eggs,,71.33333333333333
+2019-06-10,DailyNeeds,Free Range Eggs,,71.66666666666667
+2019-06-13,DailyNeeds,Free Range Eggs,,73.5
+2019-06-16,DailyNeeds,Free Range Eggs,,70.5
+2019-06-18,DailyNeeds,Free Range Eggs,,71.0
+2019-07-23,DailyNeeds,Free Range Eggs,,70.0
+2019-07-26,DailyNeeds,Free Range Eggs,,72.5
+2019-08-25,DailyNeeds,Free Range Eggs,,70.0
+2019-09-06,DailyNeeds,Free Range Eggs,,70.0
+2019-09-22,DailyNeeds,Free Range Eggs,,69.5
+2019-09-25,DailyNeeds,Free Range Eggs,,70.0
+2019-10-03,DailyNeeds,Free Range Eggs,,70.66666666666667
+2019-10-04,DailyNeeds,Free Range Eggs,,69.33333333333333
+2019-10-09,DailyNeeds,Free Range Eggs,,69.5
+2019-10-12,DailyNeeds,Free Range Eggs,,68.5
+2019-10-22,DailyNeeds,Free Range Eggs,,69.0
+2019-10-23,DailyNeeds,Free Range Eggs,,71.0
+2019-11-08,DailyNeeds,Free Range Eggs,,69.5
+2019-11-28,DailyNeeds,Free Range Eggs,,69.5
+2019-12-02,DailyNeeds,Free Range Eggs,,68.0
+2019-12-05,DailyNeeds,Free Range Eggs,,68.5
+2019-12-07,DailyNeeds,Free Range Eggs,,67.0
+2019-12-17,DailyNeeds,Free Range Eggs,,69.0
+2019-12-28,DailyNeeds,Free Range Eggs,,68.0
+2020-01-02,DailyNeeds,Free Range Eggs,,69.5
+2020-01-11,DailyNeeds,Free Range Eggs,,67.0
+2020-01-24,DailyNeeds,Free Range Eggs,,68.5
+2020-01-29,DailyNeeds,Free Range Eggs,,68.5
+2020-02-07,DailyNeeds,Free Range Eggs,,40.900000000000006
+2020-02-17,DailyNeeds,Free Range Eggs,,68.0
+2020-02-27,DailyNeeds,Free Range Eggs,,68.33333333333333
+2020-02-28,DailyNeeds,Free Range Eggs,,67.66666666666667
+2020-03-16,DailyNeeds,Free Range Eggs,,69.5
+2020-04-05,DailyNeeds,Free Range Eggs,,69.5
+2020-04-12,DailyNeeds,Free Range Eggs,,70.0
+2020-04-18,DailyNeeds,Free Range Eggs,,69.5
+2020-04-20,DailyNeeds,Free Range Eggs,,70.5
+2020-05-15,DailyNeeds,Free Range Eggs,,71.5
+2020-05-22,DailyNeeds,Free Range Eggs,,73.0
+2020-06-12,DailyNeeds,Free Range Eggs,,73.0
+2020-06-14,DailyNeeds,Free Range Eggs,,72.0
+2020-06-21,DailyNeeds,Free Range Eggs,,73.0
+2020-06-22,DailyNeeds,Free Range Eggs,,73.0
+2020-06-29,DailyNeeds,Free Range Eggs,,71.0
+2020-07-05,DailyNeeds,Free Range Eggs,,72.5
+2020-07-14,DailyNeeds,Free Range Eggs,,73.0
+2020-07-31,DailyNeeds,Free Range Eggs,,74.0
+2020-08-01,DailyNeeds,Free Range Eggs,,72.0
+2020-08-12,DailyNeeds,Free Range Eggs,,74.5
+2020-08-21,DailyNeeds,Free Range Eggs,,73.0
+2020-08-25,DailyNeeds,Free Range Eggs,,71.0
+2020-09-01,DailyNeeds,Free Range Eggs,,72.0
+2020-10-05,DailyNeeds,Free Range Eggs,,69.5
+2020-10-09,DailyNeeds,Free Range Eggs,,72.5
+2020-10-17,DailyNeeds,Free Range Eggs,,71.5
+2020-10-19,DailyNeeds,Free Range Eggs,,71.5
+2020-10-25,DailyNeeds,Free Range Eggs,,70.0
+2020-11-01,DailyNeeds,Free Range Eggs,,68.5
+2020-11-12,DailyNeeds,Free Range Eggs,,71.5
+2020-11-14,DailyNeeds,Free Range Eggs,,70.0
+2020-11-20,DailyNeeds,Free Range Eggs,,71.0
+2020-12-09,DailyNeeds,Free Range Eggs,,72.0
+2020-12-11,DailyNeeds,Free Range Eggs,,70.5
+2020-12-20,DailyNeeds,Free Range Eggs,,67.5
+2021-01-01,DailyNeeds,Free Range Eggs,,70.0
+2021-01-03,DailyNeeds,Free Range Eggs,,69.5
+2021-01-30,DailyNeeds,Free Range Eggs,,71.0
+2021-02-05,DailyNeeds,Free Range Eggs,,71.0
+2021-02-14,DailyNeeds,Free Range Eggs,,68.5
+2021-03-25,DailyNeeds,Free Range Eggs,,73.0
+2021-04-07,DailyNeeds,Free Range Eggs,,73.0
+2021-04-21,DailyNeeds,Free Range Eggs,,75.0
+2021-04-26,DailyNeeds,Free Range Eggs,,72.5
+2021-05-05,DailyNeeds,Free Range Eggs,,74.0
+2021-05-11,DailyNeeds,Free Range Eggs,,74.5
+2021-05-24,DailyNeeds,Free Range Eggs,,73.0
+2021-06-01,DailyNeeds,Free Range Eggs,,75.0
+2021-06-16,DailyNeeds,Free Range Eggs,,76.66666666666667
+2021-06-17,DailyNeeds,Free Range Eggs,,77.33333333333333
+2021-06-20,DailyNeeds,Free Range Eggs,,72.5
+2021-06-25,DailyNeeds,Free Range Eggs,,75.0
+2021-06-29,DailyNeeds,Free Range Eggs,,75.0
+2021-07-10,DailyNeeds,Free Range Eggs,,75.0
+2021-07-11,DailyNeeds,Free Range Eggs,,74.0
+2021-07-19,DailyNeeds,Free Range Eggs,,74.0
+2021-07-27,DailyNeeds,Free Range Eggs,,74.0
+2021-07-30,DailyNeeds,Free Range Eggs,,76.5
+2021-08-13,DailyNeeds,Free Range Eggs,,75.5
+2021-09-19,DailyNeeds,Free Range Eggs,,73.0
+2021-09-28,DailyNeeds,Free Range Eggs,,74.5
+2021-09-30,DailyNeeds,Free Range Eggs,,75.5
+2021-10-02,DailyNeeds,Free Range Eggs,,72.5
+2021-10-07,DailyNeeds,Free Range Eggs,,73.5
+2021-10-09,DailyNeeds,Free Range Eggs,,72.0
+2021-10-16,DailyNeeds,Free Range Eggs,,72.5
+2021-11-07,DailyNeeds,Free Range Eggs,,162.33333333333331
+2021-11-08,DailyNeeds,Free Range Eggs,,253.66666666666666
+2021-11-14,DailyNeeds,Free Range Eggs,,69.5
+2021-12-17,DailyNeeds,Free Range Eggs,,70.5
+2019-01-09,DailyNeeds,Organic Milk,,95.5
+2019-01-23,DailyNeeds,Organic Milk,,97.5
+2019-02-02,DailyNeeds,Organic Milk,,94.5
+2019-02-22,DailyNeeds,Organic Milk,,96.5
+2019-03-10,DailyNeeds,Organic Milk,,95.5
+2019-03-14,DailyNeeds,Organic Milk,,98.5
+2019-04-12,DailyNeeds,Organic Milk,,98.0
+2019-04-15,DailyNeeds,Organic Milk,,97.0
+2019-04-29,DailyNeeds,Organic Milk,,96.5
+2019-05-26,DailyNeeds,Organic Milk,,97.5
+2019-06-19,DailyNeeds,Organic Milk,,101.0
+2019-06-21,DailyNeeds,Organic Milk,,101.0
+2019-07-17,DailyNeeds,Organic Milk,,101.0
+2019-07-25,DailyNeeds,Organic Milk,,98.5
+2019-08-21,DailyNeeds,Organic Milk,,101.5
+2019-09-04,DailyNeeds,Organic Milk,,100.0
+2019-09-07,DailyNeeds,Organic Milk,,99.5
+2019-09-14,DailyNeeds,Organic Milk,,98.0
+2019-09-18,DailyNeeds,Organic Milk,,101.5
+2019-09-30,DailyNeeds,Organic Milk,,103.5
+2019-10-01,DailyNeeds,Organic Milk,,102.0
+2019-10-02,DailyNeeds,Organic Milk,,100.5
+2019-10-24,DailyNeeds,Organic Milk,,98.66666666666667
+2019-10-25,DailyNeeds,Organic Milk,,97.33333333333333
+2019-10-30,DailyNeeds,Organic Milk,,97.5
+2019-11-13,DailyNeeds,Organic Milk,,100.0
+2019-12-23,DailyNeeds,Organic Milk,,97.0
+2020-02-12,DailyNeeds,Organic Milk,,99.0
+2020-02-28,DailyNeeds,Organic Milk,,101.0
+2020-03-17,DailyNeeds,Organic Milk,,99.5
+2020-03-29,DailyNeeds,Organic Milk,,99.66666666666667
+2020-03-30,DailyNeeds,Organic Milk,,99.33333333333333
+2020-04-09,DailyNeeds,Organic Milk,,102.0
+2020-04-10,DailyNeeds,Organic Milk,,101.0
+2020-04-20,DailyNeeds,Organic Milk,,98.0
+2020-06-03,DailyNeeds,Organic Milk,,104.0
+2020-07-07,DailyNeeds,Organic Milk,,102.5
+2020-07-16,DailyNeeds,Organic Milk,,103.5
+2020-08-23,DailyNeeds,Organic Milk,,102.0
+2020-08-26,DailyNeeds,Organic Milk,,101.5
+2020-09-09,DailyNeeds,Organic Milk,,104.5
+2020-09-16,DailyNeeds,Organic Milk,,103.0
+2020-10-19,DailyNeeds,Organic Milk,,60.199999999999996
+2020-10-31,DailyNeeds,Organic Milk,,99.0
+2020-11-14,DailyNeeds,Organic Milk,,101.5
+2020-11-16,DailyNeeds,Organic Milk,,102.0
+2020-11-20,DailyNeeds,Organic Milk,,101.5
+2020-12-01,DailyNeeds,Organic Milk,,102.0
+2020-12-23,DailyNeeds,Organic Milk,,103.0
+2020-12-25,DailyNeeds,Organic Milk,,102.0
+2021-01-01,DailyNeeds,Organic Milk,,105.0
+2021-01-16,DailyNeeds,Organic Milk,,100.5
+2021-02-07,DailyNeeds,Organic Milk,,100.5
+2021-02-14,DailyNeeds,Organic Milk,,107.0
+2021-02-26,DailyNeeds,Organic Milk,,102.0
+2021-03-15,DailyNeeds,Organic Milk,,102.0
+2021-03-31,DailyNeeds,Organic Milk,,104.5
+2021-05-27,DailyNeeds,Organic Milk,,106.5
+2021-06-06,DailyNeeds,Organic Milk,,103.0
+2021-06-15,DailyNeeds,Organic Milk,,104.0
+2021-07-11,DailyNeeds,Organic Milk,,103.5
+2021-08-04,DailyNeeds,Organic Milk,,105.5
+2021-08-25,DailyNeeds,Organic Milk,,106.0
+2021-09-28,DailyNeeds,Organic Milk,,108.0
+2021-10-01,DailyNeeds,Organic Milk,,110.5
+2021-10-05,DailyNeeds,Organic Milk,,112.0
+2021-11-01,DailyNeeds,Organic Milk,,106.0
+2021-11-07,DailyNeeds,Organic Milk,,102.5
+2021-12-29,DailyNeeds,Organic Milk,,105.5
+2019-01-07,DailyNeeds,Whole Wheat Bread,,50.0
+2019-01-21,DailyNeeds,Whole Wheat Bread,,51.5
+2019-01-28,DailyNeeds,Whole Wheat Bread,,53.5
+2019-01-31,DailyNeeds,Whole Wheat Bread,,52.0
+2019-02-03,DailyNeeds,Whole Wheat Bread,,51.0
+2019-02-15,DailyNeeds,Whole Wheat Bread,,52.0
+2019-02-20,DailyNeeds,Whole Wheat Bread,,53.0
+2019-02-21,DailyNeeds,Whole Wheat Bread,,53.0
+2019-02-24,DailyNeeds,Whole Wheat Bread,,52.0
+2019-03-02,DailyNeeds,Whole Wheat Bread,,52.5
+2019-03-16,DailyNeeds,Whole Wheat Bread,,52.5
+2019-03-27,DailyNeeds,Whole Wheat Bread,,52.5
+2019-04-07,DailyNeeds,Whole Wheat Bread,,61.0
+2019-04-12,DailyNeeds,Whole Wheat Bread,,62.5
+2019-04-18,DailyNeeds,Whole Wheat Bread,,54.0
+2019-04-27,DailyNeeds,Whole Wheat Bread,,54.0
+2019-05-05,DailyNeeds,Whole Wheat Bread,,53.0
+2019-05-20,DailyNeeds,Whole Wheat Bread,,52.5
+2019-05-29,DailyNeeds,Whole Wheat Bread,,56.5
+2019-06-02,DailyNeeds,Whole Wheat Bread,,54.5
+2019-06-22,DailyNeeds,Whole Wheat Bread,,55.5
+2019-07-08,DailyNeeds,Whole Wheat Bread,,52.0
+2019-07-22,DailyNeeds,Whole Wheat Bread,,54.0
+2019-07-23,DailyNeeds,Whole Wheat Bread,,54.0
+2019-07-24,DailyNeeds,Whole Wheat Bread,,54.0
+2019-07-25,DailyNeeds,Whole Wheat Bread,,54.0
+2019-08-10,DailyNeeds,Whole Wheat Bread,,54.0
+2019-09-06,DailyNeeds,Whole Wheat Bread,,55.0
+2019-09-13,DailyNeeds,Whole Wheat Bread,,53.5
+2019-09-15,DailyNeeds,Whole Wheat Bread,,53.666666666666664
+2019-09-16,DailyNeeds,Whole Wheat Bread,,54.333333333333336
+2019-09-28,DailyNeeds,Whole Wheat Bread,,54.0
+2019-10-02,DailyNeeds,Whole Wheat Bread,,55.5
+2019-10-21,DailyNeeds,Whole Wheat Bread,,57.5
+2019-10-25,DailyNeeds,Whole Wheat Bread,,55.0
+2019-11-03,DailyNeeds,Whole Wheat Bread,,55.0
+2019-11-10,DailyNeeds,Whole Wheat Bread,,55.333333333333336
+2019-11-11,DailyNeeds,Whole Wheat Bread,,54.666666666666664
+2019-11-13,DailyNeeds,Whole Wheat Bread,,55.666666666666664
+2019-11-14,DailyNeeds,Whole Wheat Bread,,57.333333333333336
+2019-11-20,DailyNeeds,Whole Wheat Bread,,55.333333333333336
+2019-11-21,DailyNeeds,Whole Wheat Bread,,55.666666666666664
+2019-11-23,DailyNeeds,Whole Wheat Bread,,54.5
+2019-12-03,DailyNeeds,Whole Wheat Bread,,54.5
+2019-12-16,DailyNeeds,Whole Wheat Bread,,53.5
+2020-01-05,DailyNeeds,Whole Wheat Bread,,31.799999999999997
+2020-01-09,DailyNeeds,Whole Wheat Bread,,56.0
+2020-01-11,DailyNeeds,Whole Wheat Bread,,54.5
+2020-01-15,DailyNeeds,Whole Wheat Bread,,54.0
+2020-01-17,DailyNeeds,Whole Wheat Bread,,52.333333333333336
+2020-01-18,DailyNeeds,Whole Wheat Bread,,51.666666666666664
+2020-01-20,DailyNeeds,Whole Wheat Bread,,52.333333333333336
+2020-01-21,DailyNeeds,Whole Wheat Bread,,53.666666666666664
+2020-01-30,DailyNeeds,Whole Wheat Bread,,55.5
+2020-02-21,DailyNeeds,Whole Wheat Bread,,56.0
+2020-02-22,DailyNeeds,Whole Wheat Bread,,55.0
+2020-02-29,DailyNeeds,Whole Wheat Bread,,54.666666666666664
+2020-03-01,DailyNeeds,Whole Wheat Bread,,55.333333333333336
+2020-03-06,DailyNeeds,Whole Wheat Bread,,55.0
+2020-03-09,DailyNeeds,Whole Wheat Bread,,55.0
+2020-03-11,DailyNeeds,Whole Wheat Bread,,56.5
+2020-03-13,DailyNeeds,Whole Wheat Bread,,56.5
+2020-03-24,DailyNeeds,Whole Wheat Bread,,57.0
+2020-03-25,DailyNeeds,Whole Wheat Bread,,57.0
+2020-04-13,DailyNeeds,Whole Wheat Bread,,55.0
+2020-06-09,DailyNeeds,Whole Wheat Bread,,58.5
+2020-06-26,DailyNeeds,Whole Wheat Bread,,58.0
+2020-06-28,DailyNeeds,Whole Wheat Bread,,57.5
+2020-07-01,DailyNeeds,Whole Wheat Bread,,59.0
+2020-07-07,DailyNeeds,Whole Wheat Bread,,58.5
+2020-07-09,DailyNeeds,Whole Wheat Bread,,60.5
+2020-07-17,DailyNeeds,Whole Wheat Bread,,57.0
+2020-07-21,DailyNeeds,Whole Wheat Bread,,58.5
+2020-07-23,DailyNeeds,Whole Wheat Bread,,59.5
+2020-07-25,DailyNeeds,Whole Wheat Bread,,58.0
+2020-08-03,DailyNeeds,Whole Wheat Bread,,56.5
+2020-08-17,DailyNeeds,Whole Wheat Bread,,57.0
+2020-08-24,DailyNeeds,Whole Wheat Bread,,57.5
+2020-08-26,DailyNeeds,Whole Wheat Bread,,57.333333333333336
+2020-08-27,DailyNeeds,Whole Wheat Bread,,58.666666666666664
+2020-08-29,DailyNeeds,Whole Wheat Bread,,58.0
+2020-09-06,DailyNeeds,Whole Wheat Bread,,57.0
+2020-09-10,DailyNeeds,Whole Wheat Bread,,59.0
+2020-09-18,DailyNeeds,Whole Wheat Bread,,57.5
+2020-09-24,DailyNeeds,Whole Wheat Bread,,57.5
+2020-09-27,DailyNeeds,Whole Wheat Bread,,57.0
+2020-09-28,DailyNeeds,Whole Wheat Bread,,57.0
+2020-09-30,DailyNeeds,Whole Wheat Bread,,58.0
+2020-10-07,DailyNeeds,Whole Wheat Bread,,58.5
+2020-10-11,DailyNeeds,Whole Wheat Bread,,59.0
+2020-10-26,DailyNeeds,Whole Wheat Bread,,57.0
+2020-11-13,DailyNeeds,Whole Wheat Bread,,57.0
+2020-11-28,DailyNeeds,Whole Wheat Bread,,59.0
+2020-12-02,DailyNeeds,Whole Wheat Bread,,59.0
+2020-12-06,DailyNeeds,Whole Wheat Bread,,57.0
+2020-12-08,DailyNeeds,Whole Wheat Bread,,57.0
+2020-12-18,DailyNeeds,Whole Wheat Bread,,58.0
+2020-12-20,DailyNeeds,Whole Wheat Bread,,58.0
+2021-01-12,DailyNeeds,Whole Wheat Bread,,59.333333333333336
+2021-01-13,DailyNeeds,Whole Wheat Bread,,58.666666666666664
+2021-01-18,DailyNeeds,Whole Wheat Bread,,58.5
+2021-02-19,DailyNeeds,Whole Wheat Bread,,57.5
+2021-03-19,DailyNeeds,Whole Wheat Bread,,59.5
+2021-04-03,DailyNeeds,Whole Wheat Bread,,59.5
+2021-04-13,DailyNeeds,Whole Wheat Bread,,60.0
+2021-04-20,DailyNeeds,Whole Wheat Bread,,60.0
+2021-04-23,DailyNeeds,Whole Wheat Bread,,60.0
+2021-04-25,DailyNeeds,Whole Wheat Bread,,59.5
+2021-04-27,DailyNeeds,Whole Wheat Bread,,59.5
+2021-05-01,DailyNeeds,Whole Wheat Bread,,58.0
+2021-05-28,DailyNeeds,Whole Wheat Bread,,61.0
+2021-05-29,DailyNeeds,Whole Wheat Bread,,60.0
+2021-06-03,DailyNeeds,Whole Wheat Bread,,60.5
+2021-06-20,DailyNeeds,Whole Wheat Bread,,61.5
+2021-06-22,DailyNeeds,Whole Wheat Bread,,62.333333333333336
+2021-06-23,DailyNeeds,Whole Wheat Bread,,61.666666666666664
+2021-07-06,DailyNeeds,Whole Wheat Bread,,61.5
+2021-07-16,DailyNeeds,Whole Wheat Bread,,63.0
+2021-07-17,DailyNeeds,Whole Wheat Bread,,62.0
+2021-07-18,DailyNeeds,Whole Wheat Bread,,61.0
+2021-07-20,DailyNeeds,Whole Wheat Bread,,60.5
+2021-07-24,DailyNeeds,Whole Wheat Bread,,59.5
+2021-08-18,DailyNeeds,Whole Wheat Bread,,60.5
+2021-08-20,DailyNeeds,Whole Wheat Bread,,59.5
+2021-09-26,DailyNeeds,Whole Wheat Bread,,60.5
+2021-10-10,DailyNeeds,Whole Wheat Bread,,60.0
+2021-10-14,DailyNeeds,Whole Wheat Bread,,62.0
+2021-10-30,DailyNeeds,Whole Wheat Bread,,60.5
+2021-11-06,DailyNeeds,Whole Wheat Bread,,58.5
+2021-11-20,DailyNeeds,Whole Wheat Bread,,61.5
+2021-12-03,DailyNeeds,Whole Wheat Bread,,62.0
+2021-12-06,DailyNeeds,Whole Wheat Bread,,59.0
+2021-12-17,DailyNeeds,Whole Wheat Bread,,61.0
+2021-12-20,DailyNeeds,Whole Wheat Bread,,59.5
+2021-12-26,DailyNeeds,Whole Wheat Bread,,59.0
+2021-12-30,DailyNeeds,Whole Wheat Bread,,59.0
+2019-01-02,FreshMart,Free Range Eggs,,57.5
+2019-01-09,FreshMart,Free Range Eggs,,56.0
+2019-01-17,FreshMart,Free Range Eggs,,57.666666666666664
+2019-01-18,FreshMart,Free Range Eggs,,57.333333333333336
+2019-01-20,FreshMart,Free Range Eggs,,56.5
+2019-01-30,FreshMart,Free Range Eggs,,57.5
+2019-02-05,FreshMart,Free Range Eggs,,55.0
+2019-02-15,FreshMart,Free Range Eggs,,35.400000000000006
+2019-03-02,FreshMart,Free Range Eggs,,59.333333333333336
+2019-03-03,FreshMart,Free Range Eggs,,57.666666666666664
+2019-03-05,FreshMart,Free Range Eggs,,58.0
+2019-03-18,FreshMart,Free Range Eggs,,55.5
+2019-03-20,FreshMart,Free Range Eggs,,58.0
+2019-03-22,FreshMart,Free Range Eggs,,60.0
+2019-04-04,FreshMart,Free Range Eggs,,62.0
+2019-04-16,FreshMart,Free Range Eggs,,57.5
+2019-04-18,FreshMart,Free Range Eggs,,60.0
+2019-05-20,FreshMart,Free Range Eggs,,60.5
+2019-05-29,FreshMart,Free Range Eggs,,61.0
+2019-06-08,FreshMart,Free Range Eggs,,61.0
+2019-06-16,FreshMart,Free Range Eggs,,60.5
+2019-07-25,FreshMart,Free Range Eggs,,61.5
+2019-08-09,FreshMart,Free Range Eggs,,70.5
+2019-08-12,FreshMart,Free Range Eggs,,67.5
+2019-09-18,FreshMart,Free Range Eggs,,61.0
+2019-10-18,FreshMart,Free Range Eggs,,60.5
+2019-10-23,FreshMart,Free Range Eggs,,59.0
+2019-11-11,FreshMart,Free Range Eggs,,58.5
+2019-12-03,FreshMart,Free Range Eggs,,61.333333333333336
+2019-12-04,FreshMart,Free Range Eggs,,60.666666666666664
+2019-12-06,FreshMart,Free Range Eggs,,60.0
+2019-12-08,FreshMart,Free Range Eggs,,58.5
+2019-12-13,FreshMart,Free Range Eggs,,59.5
+2019-12-18,FreshMart,Free Range Eggs,,60.5
+2019-12-22,FreshMart,Free Range Eggs,,59.5
+2020-01-17,FreshMart,Free Range Eggs,,59.5
+2020-01-19,FreshMart,Free Range Eggs,,57.0
+2020-01-22,FreshMart,Free Range Eggs,,57.5
+2020-01-26,FreshMart,Free Range Eggs,,56.5
+2020-02-29,FreshMart,Free Range Eggs,,58.0
+2020-03-12,FreshMart,Free Range Eggs,,60.5
+2020-03-16,FreshMart,Free Range Eggs,,59.0
+2020-04-27,FreshMart,Free Range Eggs,,61.0
+2020-04-28,FreshMart,Free Range Eggs,,61.0
+2020-04-29,FreshMart,Free Range Eggs,,61.0
+2020-05-13,FreshMart,Free Range Eggs,,63.5
+2020-05-25,FreshMart,Free Range Eggs,,62.0
+2020-06-23,FreshMart,Free Range Eggs,,63.5
+2020-06-26,FreshMart,Free Range Eggs,,63.5
+2020-06-28,FreshMart,Free Range Eggs,,63.0
+2020-06-29,FreshMart,Free Range Eggs,,65.0
+2020-07-29,FreshMart,Free Range Eggs,,66.5
+2020-08-08,FreshMart,Free Range Eggs,,65.0
+2020-08-10,FreshMart,Free Range Eggs,,63.5
+2020-08-12,FreshMart,Free Range Eggs,,64.0
+2020-08-17,FreshMart,Free Range Eggs,,65.0
+2020-08-19,FreshMart,Free Range Eggs,,65.66666666666667
+2020-08-20,FreshMart,Free Range Eggs,,65.33333333333333
+2020-09-27,FreshMart,Free Range Eggs,,59.5
+2020-10-03,FreshMart,Free Range Eggs,,62.0
+2020-10-20,FreshMart,Free Range Eggs,,64.0
+2020-11-24,FreshMart,Free Range Eggs,,61.0
+2020-12-04,FreshMart,Free Range Eggs,,59.0
+2020-12-13,FreshMart,Free Range Eggs,,60.0
+2020-12-20,FreshMart,Free Range Eggs,,60.0
+2021-01-11,FreshMart,Free Range Eggs,,59.666666666666664
+2021-01-12,FreshMart,Free Range Eggs,,60.333333333333336
+2021-01-28,FreshMart,Free Range Eggs,,62.0
+2021-02-06,FreshMart,Free Range Eggs,,60.5
+2021-02-16,FreshMart,Free Range Eggs,,62.0
+2021-02-24,FreshMart,Free Range Eggs,,62.5
+2021-02-26,FreshMart,Free Range Eggs,,63.5
+2021-03-01,FreshMart,Free Range Eggs,,61.0
+2021-03-09,FreshMart,Free Range Eggs,,62.0
+2021-03-16,FreshMart,Free Range Eggs,,61.0
+2021-03-21,FreshMart,Free Range Eggs,,61.5
+2021-03-23,FreshMart,Free Range Eggs,,63.5
+2021-04-17,FreshMart,Free Range Eggs,,63.5
+2021-04-18,FreshMart,Free Range Eggs,,63.0
+2021-04-19,FreshMart,Free Range Eggs,,62.5
+2021-05-04,FreshMart,Free Range Eggs,,63.5
+2021-05-14,FreshMart,Free Range Eggs,,67.0
+2021-05-15,FreshMart,Free Range Eggs,,66.0
+2021-05-18,FreshMart,Free Range Eggs,,62.0
+2021-06-21,FreshMart,Free Range Eggs,,62.5
+2021-07-09,FreshMart,Free Range Eggs,,65.5
+2021-07-12,FreshMart,Free Range Eggs,,64.0
+2021-07-19,FreshMart,Free Range Eggs,,63.5
+2021-07-22,FreshMart,Free Range Eggs,,67.0
+2021-07-30,FreshMart,Free Range Eggs,,67.5
+2021-08-01,FreshMart,Free Range Eggs,,66.0
+2021-08-08,FreshMart,Free Range Eggs,,63.333333333333336
+2021-08-09,FreshMart,Free Range Eggs,,63.666666666666664
+2021-08-14,FreshMart,Free Range Eggs,,62.0
+2021-08-22,FreshMart,Free Range Eggs,,64.0
+2021-08-28,FreshMart,Free Range Eggs,,63.0
+2021-08-29,FreshMart,Free Range Eggs,,60.0
+2021-09-04,FreshMart,Free Range Eggs,,65.5
+2021-09-16,FreshMart,Free Range Eggs,,64.0
+2021-09-20,FreshMart,Free Range Eggs,,63.333333333333336
+2021-09-21,FreshMart,Free Range Eggs,,64.66666666666667
+2021-09-25,FreshMart,Free Range Eggs,,62.0
+2021-09-27,FreshMart,Free Range Eggs,,62.5
+2021-10-02,FreshMart,Free Range Eggs,,62.5
+2021-10-09,FreshMart,Free Range Eggs,,63.0
+2021-10-17,FreshMart,Free Range Eggs,,62.0
+2021-11-19,FreshMart,Free Range Eggs,,62.0
+2021-11-24,FreshMart,Free Range Eggs,,63.5
+2021-11-29,FreshMart,Free Range Eggs,,62.0
+2021-12-02,FreshMart,Free Range Eggs,,62.5
+2021-12-08,FreshMart,Free Range Eggs,,64.5
+2021-12-20,FreshMart,Free Range Eggs,,61.0
+2021-12-22,FreshMart,Free Range Eggs,,63.0
+2021-12-24,FreshMart,Free Range Eggs,,62.5
+2021-12-28,FreshMart,Free Range Eggs,,59.5
+2019-01-11,FreshMart,Organic Milk,,92.0
+2019-01-12,FreshMart,Organic Milk,,91.0
+2019-02-05,FreshMart,Organic Milk,,92.0
+2019-02-13,FreshMart,Organic Milk,,91.0
+2019-03-07,FreshMart,Organic Milk,,92.5
+2019-03-16,FreshMart,Organic Milk,,91.0
+2019-03-27,FreshMart,Organic Milk,,96.5
+2019-04-03,FreshMart,Organic Milk,,97.0
+2019-04-07,FreshMart,Organic Milk,,94.5
+2019-04-10,FreshMart,Organic Milk,,97.0
+2019-04-16,FreshMart,Organic Milk,,94.0
+2019-04-22,FreshMart,Organic Milk,,95.0
+2019-04-24,FreshMart,Organic Milk,,95.5
+2019-05-06,FreshMart,Organic Milk,,94.0
+2019-05-10,FreshMart,Organic Milk,,58.9
+2019-05-16,FreshMart,Organic Milk,,97.5
+2019-05-30,FreshMart,Organic Milk,,97.5
+2019-06-04,FreshMart,Organic Milk,,96.0
+2019-06-06,FreshMart,Organic Milk,,97.5
+2019-06-19,FreshMart,Organic Milk,,100.0
+2019-06-30,FreshMart,Organic Milk,,95.5
+2019-07-07,FreshMart,Organic Milk,,95.0
+2019-07-09,FreshMart,Organic Milk,,96.0
+2019-07-11,FreshMart,Organic Milk,,97.5
+2019-07-14,FreshMart,Organic Milk,,96.33333333333333
+2019-07-15,FreshMart,Organic Milk,,97.66666666666667
+2019-07-18,FreshMart,Organic Milk,,100.0
+2019-08-01,FreshMart,Organic Milk,,99.0
+2019-08-23,FreshMart,Organic Milk,,98.0
+2019-08-25,FreshMart,Organic Milk,,94.5
+2019-08-30,FreshMart,Organic Milk,,96.66666666666667
+2019-08-31,FreshMart,Organic Milk,,95.33333333333333
+2019-09-08,FreshMart,Organic Milk,,93.5
+2019-09-11,FreshMart,Organic Milk,,96.66666666666667
+2019-09-12,FreshMart,Organic Milk,,97.33333333333333
+2019-09-14,FreshMart,Organic Milk,,96.0
+2019-09-15,FreshMart,Organic Milk,,94.0
+2019-09-21,FreshMart,Organic Milk,,93.5
+2019-09-29,FreshMart,Organic Milk,,96.0
+2019-10-03,FreshMart,Organic Milk,,96.5
+2019-10-15,FreshMart,Organic Milk,,94.5
+2019-10-17,FreshMart,Organic Milk,,96.0
+2019-10-19,FreshMart,Organic Milk,,95.5
+2019-10-22,FreshMart,Organic Milk,,94.0
+2019-11-30,FreshMart,Organic Milk,,91.0
+2019-12-09,FreshMart,Organic Milk,,90.5
+2020-01-12,FreshMart,Organic Milk,,91.0
+2020-01-24,FreshMart,Organic Milk,,93.0
+2020-01-27,FreshMart,Organic Milk,,92.33333333333333
+2020-01-28,FreshMart,Organic Milk,,92.66666666666667
+2020-02-02,FreshMart,Organic Milk,,94.0
+2020-02-04,FreshMart,Organic Milk,,94.0
+2020-02-09,FreshMart,Organic Milk,,93.0
+2020-02-11,FreshMart,Organic Milk,,94.0
+2020-02-21,FreshMart,Organic Milk,,95.5
+2020-02-27,FreshMart,Organic Milk,,96.0
+2020-02-28,FreshMart,Organic Milk,,95.0
+2020-03-01,FreshMart,Organic Milk,,93.0
+2020-03-02,FreshMart,Organic Milk,,92.0
+2020-03-09,FreshMart,Organic Milk,,94.0
+2020-03-27,FreshMart,Organic Milk,,96.5
+2020-04-02,FreshMart,Organic Milk,,97.5
+2020-04-08,FreshMart,Organic Milk,,97.0
+2020-04-10,FreshMart,Organic Milk,,96.5
+2020-04-12,FreshMart,Organic Milk,,93.5
+2020-04-18,FreshMart,Organic Milk,,98.0
+2020-04-22,FreshMart,Organic Milk,,100.0
+2020-04-27,FreshMart,Organic Milk,,97.0
+2020-05-06,FreshMart,Organic Milk,,98.33333333333333
+2020-05-07,FreshMart,Organic Milk,,99.66666666666667
+2020-05-22,FreshMart,Organic Milk,,98.0
+2020-05-31,FreshMart,Organic Milk,,99.0
+2020-06-04,FreshMart,Organic Milk,,101.0
+2020-06-06,FreshMart,Organic Milk,,97.5
+2020-06-18,FreshMart,Organic Milk,,100.5
+2020-06-21,FreshMart,Organic Milk,,18.8
+2020-06-23,FreshMart,Organic Milk,,60.400000000000006
+2020-07-04,FreshMart,Organic Milk,,99.0
+2020-07-06,FreshMart,Organic Milk,,99.0
+2020-07-09,FreshMart,Organic Milk,,99.5
+2020-07-24,FreshMart,Organic Milk,,99.5
+2020-07-29,FreshMart,Organic Milk,,101.0
+2020-08-01,FreshMart,Organic Milk,,99.0
+2020-08-08,FreshMart,Organic Milk,,98.5
+2020-08-29,FreshMart,Organic Milk,,97.0
+2020-09-05,FreshMart,Organic Milk,,98.5
+2020-09-13,FreshMart,Organic Milk,,97.5
+2020-09-23,FreshMart,Organic Milk,,98.5
+2020-09-26,FreshMart,Organic Milk,,97.0
+2020-09-29,FreshMart,Organic Milk,,97.5
+2020-10-03,FreshMart,Organic Milk,,97.5
+2020-10-10,FreshMart,Organic Milk,,97.5
+2020-10-16,FreshMart,Organic Milk,,98.33333333333333
+2020-10-17,FreshMart,Organic Milk,,96.66666666666667
+2020-10-22,FreshMart,Organic Milk,,283.0
+2020-10-26,FreshMart,Organic Milk,,96.0
+2020-10-27,FreshMart,Organic Milk,,97.0
+2020-11-01,FreshMart,Organic Milk,,94.0
+2020-11-18,FreshMart,Organic Milk,,98.5
+2020-11-26,FreshMart,Organic Milk,,96.0
+2020-11-29,FreshMart,Organic Milk,,94.0
+2020-12-01,FreshMart,Organic Milk,,95.33333333333333
+2020-12-02,FreshMart,Organic Milk,,95.66666666666667
+2021-01-08,FreshMart,Organic Milk,,94.0
+2021-01-09,FreshMart,Organic Milk,,93.0
+2021-01-14,FreshMart,Organic Milk,,96.33333333333333
+2021-01-15,FreshMart,Organic Milk,,95.66666666666667
+2021-01-20,FreshMart,Organic Milk,,95.5
+2021-01-27,FreshMart,Organic Milk,,97.5
+2021-01-29,FreshMart,Organic Milk,,96.0
+2021-02-01,FreshMart,Organic Milk,,95.0
+2021-02-11,FreshMart,Organic Milk,,97.5
+2021-02-19,FreshMart,Organic Milk,,97.0
+2021-02-25,FreshMart,Organic Milk,,98.0
+2021-02-26,FreshMart,Organic Milk,,97.0
+2021-02-27,FreshMart,Organic Milk,,96.0
+2021-03-06,FreshMart,Organic Milk,,97.2
+2021-03-07,FreshMart,Organic Milk,,97.4
+2021-03-08,FreshMart,Organic Milk,,97.6
+2021-03-09,FreshMart,Organic Milk,,97.8
+2021-03-14,FreshMart,Organic Milk,,97.5
+2021-03-19,FreshMart,Organic Milk,,98.33333333333333
+2021-03-20,FreshMart,Organic Milk,,96.66666666666667
+2021-04-01,FreshMart,Organic Milk,,99.0
+2021-04-03,FreshMart,Organic Milk,,97.0
+2021-04-25,FreshMart,Organic Milk,,100.25
+2021-04-26,FreshMart,Organic Milk,,100.5
+2021-04-27,FreshMart,Organic Milk,,100.75
+2021-04-29,FreshMart,Organic Milk,,99.5
+2021-05-18,FreshMart,Organic Milk,,102.0
+2021-05-21,FreshMart,Organic Milk,,102.5
+2021-05-24,FreshMart,Organic Milk,,99.0
+2021-05-29,FreshMart,Organic Milk,,102.5
+2021-06-03,FreshMart,Organic Milk,,102.0
+2021-06-05,FreshMart,Organic Milk,,100.0
+2021-06-15,FreshMart,Organic Milk,,102.5
+2021-06-30,FreshMart,Organic Milk,,103.5
+2021-07-05,FreshMart,Organic Milk,,102.5
+2021-07-06,FreshMart,Organic Milk,,103.0
+2021-07-07,FreshMart,Organic Milk,,103.5
+2021-07-10,FreshMart,Organic Milk,,101.5
+2021-07-15,FreshMart,Organic Milk,,105.33333333333333
+2021-07-16,FreshMart,Organic Milk,,103.66666666666667
+2021-07-31,FreshMart,Organic Milk,,104.5
+2021-08-03,FreshMart,Organic Milk,,102.0
+2021-08-10,FreshMart,Organic Milk,,102.0
+2021-08-18,FreshMart,Organic Milk,,102.5
+2021-09-12,FreshMart,Organic Milk,,99.0
+2021-09-18,FreshMart,Organic Milk,,99.5
+2021-09-21,FreshMart,Organic Milk,,100.5
+2021-09-25,FreshMart,Organic Milk,,100.33333333333333
+2021-09-26,FreshMart,Organic Milk,,99.66666666666667
+2021-09-30,FreshMart,Organic Milk,,101.0
+2021-10-02,FreshMart,Organic Milk,,100.0
+2021-10-12,FreshMart,Organic Milk,,99.0
+2021-11-01,FreshMart,Organic Milk,,99.0
+2021-11-04,FreshMart,Organic Milk,,99.0
+2021-11-08,FreshMart,Organic Milk,,98.5
+2021-11-13,FreshMart,Organic Milk,,98.0
+2021-11-15,FreshMart,Organic Milk,,96.5
+2021-11-18,FreshMart,Organic Milk,,99.0
+2021-12-03,FreshMart,Organic Milk,,98.5
+2021-12-11,FreshMart,Organic Milk,,97.5
+2021-12-20,FreshMart,Organic Milk,,95.0
+2021-12-22,FreshMart,Organic Milk,,97.0
+2021-12-28,FreshMart,Organic Milk,,97.0
+2019-01-20,FreshMart,Whole Wheat Bread,,58.5
+2019-01-29,FreshMart,Whole Wheat Bread,,51.333333333333336
+2019-01-30,FreshMart,Whole Wheat Bread,,52.666666666666664
+2019-02-17,FreshMart,Whole Wheat Bread,,49.0
+2019-03-15,FreshMart,Whole Wheat Bread,,53.0
+2019-03-16,FreshMart,Whole Wheat Bread,,52.0
+2019-03-20,FreshMart,Whole Wheat Bread,,52.666666666666664
+2019-03-21,FreshMart,Whole Wheat Bread,,52.333333333333336
+2019-03-26,FreshMart,Whole Wheat Bread,,53.0
+2019-03-29,FreshMart,Whole Wheat Bread,,52.0
+2019-04-04,FreshMart,Whole Wheat Bread,,53.5
+2019-04-12,FreshMart,Whole Wheat Bread,,54.0
+2019-04-14,FreshMart,Whole Wheat Bread,,52.5
+2019-04-22,FreshMart,Whole Wheat Bread,,52.0
+2019-04-30,FreshMart,Whole Wheat Bread,,52.5
+2019-05-05,FreshMart,Whole Wheat Bread,,51.5
+2019-05-16,FreshMart,Whole Wheat Bread,,55.0
+2019-05-24,FreshMart,Whole Wheat Bread,,54.0
+2019-05-31,FreshMart,Whole Wheat Bread,,55.0
+2019-06-05,FreshMart,Whole Wheat Bread,,54.5
+2019-06-17,FreshMart,Whole Wheat Bread,,52.0
+2019-07-11,FreshMart,Whole Wheat Bread,,55.0
+2019-07-19,FreshMart,Whole Wheat Bread,,54.5
+2019-07-21,FreshMart,Whole Wheat Bread,,53.0
+2019-08-23,FreshMart,Whole Wheat Bread,,55.5
+2019-09-21,FreshMart,Whole Wheat Bread,,53.5
+2019-09-23,FreshMart,Whole Wheat Bread,,52.0
+2019-09-28,FreshMart,Whole Wheat Bread,,52.5
+2019-10-01,FreshMart,Whole Wheat Bread,,55.0
+2019-10-03,FreshMart,Whole Wheat Bread,,55.5
+2019-10-06,FreshMart,Whole Wheat Bread,,52.0
+2019-10-07,FreshMart,Whole Wheat Bread,,53.0
+2019-10-12,FreshMart,Whole Wheat Bread,,54.0
+2019-10-25,FreshMart,Whole Wheat Bread,,55.0
+2019-10-27,FreshMart,Whole Wheat Bread,,52.5
+2019-10-29,FreshMart,Whole Wheat Bread,,52.5
+2019-11-18,FreshMart,Whole Wheat Bread,,54.0
+2019-11-19,FreshMart,Whole Wheat Bread,,55.0
+2019-11-29,FreshMart,Whole Wheat Bread,,54.0
+2019-12-04,FreshMart,Whole Wheat Bread,,54.5
+2019-12-11,FreshMart,Whole Wheat Bread,,54.666666666666664
+2019-12-12,FreshMart,Whole Wheat Bread,,54.333333333333336
+2019-12-15,FreshMart,Whole Wheat Bread,,50.0
+2019-12-16,FreshMart,Whole Wheat Bread,,51.0
+2019-12-24,FreshMart,Whole Wheat Bread,,52.0
+2020-01-17,FreshMart,Whole Wheat Bread,,52.5
+2020-01-19,FreshMart,Whole Wheat Bread,,51.333333333333336
+2020-01-20,FreshMart,Whole Wheat Bread,,51.666666666666664
+2020-01-23,FreshMart,Whole Wheat Bread,,54.5
+2020-01-26,FreshMart,Whole Wheat Bread,,52.0
+2020-02-07,FreshMart,Whole Wheat Bread,,54.666666666666664
+2020-02-08,FreshMart,Whole Wheat Bread,,53.333333333333336
+2020-02-16,FreshMart,Whole Wheat Bread,,52.5
+2020-02-19,FreshMart,Whole Wheat Bread,,56.0
+2020-03-15,FreshMart,Whole Wheat Bread,,54.5
+2020-03-23,FreshMart,Whole Wheat Bread,,61.666666666666664
+2020-03-24,FreshMart,Whole Wheat Bread,,63.333333333333336
+2020-03-28,FreshMart,Whole Wheat Bread,,62.0
+2020-04-05,FreshMart,Whole Wheat Bread,,53.5
+2020-04-30,FreshMart,Whole Wheat Bread,,56.5
+2020-05-24,FreshMart,Whole Wheat Bread,,54.0
+2020-05-26,FreshMart,Whole Wheat Bread,,55.0
+2020-06-04,FreshMart,Whole Wheat Bread,,57.0
+2020-06-24,FreshMart,Whole Wheat Bread,,56.5
+2020-06-28,FreshMart,Whole Wheat Bread,,55.5
+2020-07-08,FreshMart,Whole Wheat Bread,,57.5
+2020-07-15,FreshMart,Whole Wheat Bread,,55.0
+2020-07-16,FreshMart,Whole Wheat Bread,,56.0
+2020-08-06,FreshMart,Whole Wheat Bread,,58.0
+2020-08-14,FreshMart,Whole Wheat Bread,,57.0
+2020-09-03,FreshMart,Whole Wheat Bread,,57.5
+2020-09-21,FreshMart,Whole Wheat Bread,,54.333333333333336
+2020-09-22,FreshMart,Whole Wheat Bread,,55.666666666666664
+2020-09-29,FreshMart,Whole Wheat Bread,,55.0
+2020-10-14,FreshMart,Whole Wheat Bread,,56.5
+2020-10-20,FreshMart,Whole Wheat Bread,,56.5
+2020-10-24,FreshMart,Whole Wheat Bread,,55.5
+2020-10-29,FreshMart,Whole Wheat Bread,,55.5
+2020-11-05,FreshMart,Whole Wheat Bread,,58.5
+2020-11-26,FreshMart,Whole Wheat Bread,,55.0
+2020-12-13,FreshMart,Whole Wheat Bread,,54.0
+2020-12-15,FreshMart,Whole Wheat Bread,,54.5
+2020-12-30,FreshMart,Whole Wheat Bread,,54.333333333333336
+2020-12-31,FreshMart,Whole Wheat Bread,,54.666666666666664
+2021-01-09,FreshMart,Whole Wheat Bread,,53.5
+2021-01-17,FreshMart,Whole Wheat Bread,,53.5
+2021-01-26,FreshMart,Whole Wheat Bread,,54.5
+2021-02-02,FreshMart,Whole Wheat Bread,,55.0
+2021-02-09,FreshMart,Whole Wheat Bread,,62.5
+2021-02-14,FreshMart,Whole Wheat Bread,,62.5
+2021-02-23,FreshMart,Whole Wheat Bread,,55.5
+2021-02-28,FreshMart,Whole Wheat Bread,,54.0
+2021-03-02,FreshMart,Whole Wheat Bread,,55.5
+2021-03-06,FreshMart,Whole Wheat Bread,,55.0
+2021-03-11,FreshMart,Whole Wheat Bread,,56.5
+2021-03-14,FreshMart,Whole Wheat Bread,,55.5
+2021-03-30,FreshMart,Whole Wheat Bread,,56.5
+2021-04-02,FreshMart,Whole Wheat Bread,,56.0
+2021-04-06,FreshMart,Whole Wheat Bread,,57.0
+2021-04-08,FreshMart,Whole Wheat Bread,,58.5
+2021-04-18,FreshMart,Whole Wheat Bread,,56.0
+2021-05-11,FreshMart,Whole Wheat Bread,,57.0
+2021-06-25,FreshMart,Whole Wheat Bread,,58.5
+2021-07-01,FreshMart,Whole Wheat Bread,,59.0
+2021-08-21,FreshMart,Whole Wheat Bread,,57.0
+2021-08-30,FreshMart,Whole Wheat Bread,,56.0
+2021-09-14,FreshMart,Whole Wheat Bread,,57.0
+2021-09-22,FreshMart,Whole Wheat Bread,,66.5
+2021-09-24,FreshMart,Whole Wheat Bread,,66.5
+2021-10-19,FreshMart,Whole Wheat Bread,,57.0
+2021-11-18,FreshMart,Whole Wheat Bread,,57.5
+2021-12-29,FreshMart,Whole Wheat Bread,,56.0
+2019-01-07,GreenBasket,Free Range Eggs,,71.5
+2019-01-13,GreenBasket,Free Range Eggs,,68.5
+2019-01-15,GreenBasket,Free Range Eggs,,67.33333333333333
+2019-01-16,GreenBasket,Free Range Eggs,,68.66666666666667
+2019-01-18,GreenBasket,Free Range Eggs,,68.5
+2019-01-20,GreenBasket,Free Range Eggs,,68.5
+2019-01-26,GreenBasket,Free Range Eggs,,66.66666666666667
+2019-01-27,GreenBasket,Free Range Eggs,,68.33333333333333
+2019-02-02,GreenBasket,Free Range Eggs,,68.0
+2019-02-07,GreenBasket,Free Range Eggs,,69.0
+2019-02-08,GreenBasket,Free Range Eggs,,68.0
+2019-02-11,GreenBasket,Free Range Eggs,,67.5
+2019-03-02,GreenBasket,Free Range Eggs,,72.0
+2019-03-11,GreenBasket,Free Range Eggs,,73.66666666666667
+2019-03-12,GreenBasket,Free Range Eggs,,73.33333333333333
+2019-03-27,GreenBasket,Free Range Eggs,,72.0
+2019-04-12,GreenBasket,Free Range Eggs,,72.5
+2019-05-03,GreenBasket,Free Range Eggs,,74.33333333333333
+2019-05-04,GreenBasket,Free Range Eggs,,72.66666666666667
+2019-05-07,GreenBasket,Free Range Eggs,,71.5
+2019-05-10,GreenBasket,Free Range Eggs,,72.0
+2019-05-13,GreenBasket,Free Range Eggs,,72.0
+2019-05-15,GreenBasket,Free Range Eggs,,76.0
+2019-05-17,GreenBasket,Free Range Eggs,,74.0
+2019-06-01,GreenBasket,Free Range Eggs,,73.0
+2019-06-09,GreenBasket,Free Range Eggs,,72.5
+2019-07-03,GreenBasket,Free Range Eggs,,75.5
+2019-07-16,GreenBasket,Free Range Eggs,,77.0
+2019-07-18,GreenBasket,Free Range Eggs,,75.0
+2019-07-20,GreenBasket,Free Range Eggs,,73.0
+2019-08-01,GreenBasket,Free Range Eggs,,77.0
+2019-08-16,GreenBasket,Free Range Eggs,,74.0
+2019-10-14,GreenBasket,Free Range Eggs,,41.6
+2019-10-26,GreenBasket,Free Range Eggs,,71.5
+2019-10-28,GreenBasket,Free Range Eggs,,70.0
+2019-10-31,GreenBasket,Free Range Eggs,,72.0
+2019-11-03,GreenBasket,Free Range Eggs,,68.0
+2019-11-07,GreenBasket,Free Range Eggs,,71.0
+2019-11-28,GreenBasket,Free Range Eggs,,69.0
+2019-12-08,GreenBasket,Free Range Eggs,,70.5
+2019-12-15,GreenBasket,Free Range Eggs,,70.0
+2020-01-08,GreenBasket,Free Range Eggs,,70.5
+2020-01-14,GreenBasket,Free Range Eggs,,71.0
+2020-01-19,GreenBasket,Free Range Eggs,,66.66666666666667
+2020-01-20,GreenBasket,Free Range Eggs,,66.33333333333333
+2020-01-22,GreenBasket,Free Range Eggs,,68.5
+2020-01-27,GreenBasket,Free Range Eggs,,69.5
+2020-02-22,GreenBasket,Free Range Eggs,,73.0
+2020-02-25,GreenBasket,Free Range Eggs,,71.0
+2020-03-01,GreenBasket,Free Range Eggs,,73.5
+2020-03-08,GreenBasket,Free Range Eggs,,72.0
+2020-03-12,GreenBasket,Free Range Eggs,,68.0
+2020-04-03,GreenBasket,Free Range Eggs,,73.5
+2020-04-27,GreenBasket,Free Range Eggs,,76.5
+2020-05-05,GreenBasket,Free Range Eggs,,73.0
+2020-05-06,GreenBasket,Free Range Eggs,,74.0
+2020-05-07,GreenBasket,Free Range Eggs,,75.0
+2020-05-12,GreenBasket,Free Range Eggs,,75.5
+2020-05-14,GreenBasket,Free Range Eggs,,75.5
+2020-05-17,GreenBasket,Free Range Eggs,,74.5
+2020-05-23,GreenBasket,Free Range Eggs,,74.5
+2020-05-30,GreenBasket,Free Range Eggs,,75.0
+2020-06-08,GreenBasket,Free Range Eggs,,78.0
+2020-06-12,GreenBasket,Free Range Eggs,,79.0
+2020-07-06,GreenBasket,Free Range Eggs,,74.5
+2020-07-20,GreenBasket,Free Range Eggs,,74.0
+2020-07-26,GreenBasket,Free Range Eggs,,77.0
+2020-08-13,GreenBasket,Free Range Eggs,,74.5
+2020-09-07,GreenBasket,Free Range Eggs,,77.0
+2020-09-08,GreenBasket,Free Range Eggs,,76.0
+2020-09-14,GreenBasket,Free Range Eggs,,74.0
+2020-09-22,GreenBasket,Free Range Eggs,,75.0
+2020-10-02,GreenBasket,Free Range Eggs,,73.5
+2020-10-04,GreenBasket,Free Range Eggs,,75.0
+2020-10-12,GreenBasket,Free Range Eggs,,74.5
+2020-10-15,GreenBasket,Free Range Eggs,,80.5
+2020-10-18,GreenBasket,Free Range Eggs,,80.5
+2020-10-23,GreenBasket,Free Range Eggs,,84.0
+2020-11-02,GreenBasket,Free Range Eggs,,74.33333333333333
+2020-11-03,GreenBasket,Free Range Eggs,,73.66666666666667
+2020-11-12,GreenBasket,Free Range Eggs,,72.0
+2020-11-22,GreenBasket,Free Range Eggs,,71.0
+2020-11-27,GreenBasket,Free Range Eggs,,75.0
+2020-12-17,GreenBasket,Free Range Eggs,,71.0
+2020-12-18,GreenBasket,Free Range Eggs,,72.0
+2021-01-05,GreenBasket,Free Range Eggs,,69.5
+2021-01-13,GreenBasket,Free Range Eggs,,72.5
+2021-01-19,GreenBasket,Free Range Eggs,,72.5
+2021-01-21,GreenBasket,Free Range Eggs,,75.0
+2021-01-29,GreenBasket,Free Range Eggs,,72.5
+2021-02-02,GreenBasket,Free Range Eggs,,71.5
+2021-02-05,GreenBasket,Free Range Eggs,,71.0
+2021-02-12,GreenBasket,Free Range Eggs,,72.0
+2021-02-13,GreenBasket,Free Range Eggs,,71.0
+2021-02-23,GreenBasket,Free Range Eggs,,73.0
+2021-02-24,GreenBasket,Free Range Eggs,,74.0
+2021-03-09,GreenBasket,Free Range Eggs,,72.5
+2021-03-12,GreenBasket,Free Range Eggs,,72.5
+2021-04-04,GreenBasket,Free Range Eggs,,73.5
+2021-04-07,GreenBasket,Free Range Eggs,,75.5
+2021-04-12,GreenBasket,Free Range Eggs,,75.0
+2021-04-16,GreenBasket,Free Range Eggs,,75.0
+2021-04-18,GreenBasket,Free Range Eggs,,71.5
+2021-04-23,GreenBasket,Free Range Eggs,,77.0
+2021-04-25,GreenBasket,Free Range Eggs,,74.5
+2021-05-13,GreenBasket,Free Range Eggs,,78.0
+2021-06-08,GreenBasket,Free Range Eggs,,81.0
+2021-06-10,GreenBasket,Free Range Eggs,,81.0
+2021-06-12,GreenBasket,Free Range Eggs,,79.0
+2021-06-13,GreenBasket,Free Range Eggs,,78.0
+2021-07-10,GreenBasket,Free Range Eggs,,78.5
+2021-07-25,GreenBasket,Free Range Eggs,,77.0
+2021-07-27,GreenBasket,Free Range Eggs,,78.5
+2021-08-10,GreenBasket,Free Range Eggs,,77.0
+2021-08-15,GreenBasket,Free Range Eggs,,78.5
+2021-08-28,GreenBasket,Free Range Eggs,,76.0
+2021-08-30,GreenBasket,Free Range Eggs,,77.0
+2021-09-01,GreenBasket,Free Range Eggs,,78.5
+2021-09-04,GreenBasket,Free Range Eggs,,77.5
+2021-09-07,GreenBasket,Free Range Eggs,,76.5
+2021-09-14,GreenBasket,Free Range Eggs,,78.5
+2021-09-16,GreenBasket,Free Range Eggs,,78.0
+2021-09-19,GreenBasket,Free Range Eggs,,76.0
+2021-09-26,GreenBasket,Free Range Eggs,,74.5
+2021-10-12,GreenBasket,Free Range Eggs,,75.0
+2021-10-17,GreenBasket,Free Range Eggs,,75.0
+2021-10-22,GreenBasket,Free Range Eggs,,73.5
+2021-10-28,GreenBasket,Free Range Eggs,,78.0
+2021-11-01,GreenBasket,Free Range Eggs,,71.5
+2021-11-28,GreenBasket,Free Range Eggs,,72.5
+2021-12-04,GreenBasket,Free Range Eggs,,74.5
+2021-12-17,GreenBasket,Free Range Eggs,,72.66666666666667
+2021-12-18,GreenBasket,Free Range Eggs,,71.33333333333333
+2021-12-22,GreenBasket,Free Range Eggs,,74.66666666666667
+2021-12-23,GreenBasket,Free Range Eggs,,75.33333333333333
+2019-01-03,GreenBasket,Organic Milk,,46.0
+2019-01-04,GreenBasket,Organic Milk,,45.0
+2019-01-09,GreenBasket,Organic Milk,,45.5
+2019-01-18,GreenBasket,Organic Milk,,46.5
+2019-01-25,GreenBasket,Organic Milk,,46.0
+2019-01-29,GreenBasket,Organic Milk,,46.0
+2019-02-03,GreenBasket,Organic Milk,,45.0
+2019-02-14,GreenBasket,Organic Milk,,49.5
+2019-02-17,GreenBasket,Organic Milk,,47.0
+2019-03-04,GreenBasket,Organic Milk,,48.0
+2019-03-08,GreenBasket,Organic Milk,,48.0
+2019-03-19,GreenBasket,Organic Milk,,48.0
+2019-03-23,GreenBasket,Organic Milk,,49.5
+2019-03-25,GreenBasket,Organic Milk,,49.5
+2019-04-03,GreenBasket,Organic Milk,,50.0
+2019-04-04,GreenBasket,Organic Milk,,49.0
+2019-04-07,GreenBasket,Organic Milk,,50.0
+2019-04-13,GreenBasket,Organic Milk,,50.5
+2019-04-22,GreenBasket,Organic Milk,,50.0
+2019-04-24,GreenBasket,Organic Milk,,51.0
+2019-05-02,GreenBasket,Organic Milk,,51.5
+2019-05-05,GreenBasket,Organic Milk,,52.5
+2019-05-08,GreenBasket,Organic Milk,,53.5
+2019-05-28,GreenBasket,Organic Milk,,54.0
+2019-05-31,GreenBasket,Organic Milk,,53.5
+2019-06-10,GreenBasket,Organic Milk,,52.5
+2019-06-12,GreenBasket,Organic Milk,,53.0
+2019-06-16,GreenBasket,Organic Milk,,55.666666666666664
+2019-06-17,GreenBasket,Organic Milk,,57.333333333333336
+2019-06-25,GreenBasket,Organic Milk,,53.5
+2019-06-28,GreenBasket,Organic Milk,,54.5
+2019-07-06,GreenBasket,Organic Milk,,53.5
+2019-07-11,GreenBasket,Organic Milk,,53.5
+2019-07-13,GreenBasket,Organic Milk,,53.0
+2019-07-14,GreenBasket,Organic Milk,,54.0
+2019-07-17,GreenBasket,Organic Milk,,53.666666666666664
+2019-07-18,GreenBasket,Organic Milk,,53.333333333333336
+2019-07-22,GreenBasket,Organic Milk,,53.5
+2019-08-06,GreenBasket,Organic Milk,,53.0
+2019-08-18,GreenBasket,Organic Milk,,53.0
+2019-08-23,GreenBasket,Organic Milk,,52.0
+2019-09-01,GreenBasket,Organic Milk,,51.5
+2019-09-15,GreenBasket,Organic Milk,,51.5
+2019-09-18,GreenBasket,Organic Milk,,53.5
+2019-09-26,GreenBasket,Organic Milk,,50.0
+2019-10-04,GreenBasket,Organic Milk,,51.5
+2019-10-19,GreenBasket,Organic Milk,,52.0
+2019-11-02,GreenBasket,Organic Milk,,48.5
+2019-11-18,GreenBasket,Organic Milk,,48.0
+2019-11-28,GreenBasket,Organic Milk,,50.0
+2019-12-01,GreenBasket,Organic Milk,,48.666666666666664
+2019-12-02,GreenBasket,Organic Milk,,49.333333333333336
+2019-12-10,GreenBasket,Organic Milk,,49.5
+2019-12-18,GreenBasket,Organic Milk,,49.0
+2019-12-20,GreenBasket,Organic Milk,,50.5
+2019-12-26,GreenBasket,Organic Milk,,48.5
+2020-01-03,GreenBasket,Organic Milk,,48.5
+2020-01-05,GreenBasket,Organic Milk,,47.5
+2020-01-07,GreenBasket,Organic Milk,,49.5
+2020-01-27,GreenBasket,Organic Milk,,50.0
+2020-02-04,GreenBasket,Organic Milk,,48.0
+2020-02-12,GreenBasket,Organic Milk,,49.5
+2020-03-07,GreenBasket,Organic Milk,,50.5
+2020-03-13,GreenBasket,Organic Milk,,51.5
+2020-03-20,GreenBasket,Organic Milk,,50.5
+2020-03-23,GreenBasket,Organic Milk,,50.5
+2020-03-27,GreenBasket,Organic Milk,,53.0
+2020-04-21,GreenBasket,Organic Milk,,51.5
+2020-04-24,GreenBasket,Organic Milk,,53.5
+2020-04-26,GreenBasket,Organic Milk,,52.0
+2020-05-08,GreenBasket,Organic Milk,,53.5
+2020-06-04,GreenBasket,Organic Milk,,53.0
+2020-06-10,GreenBasket,Organic Milk,,53.5
+2020-06-23,GreenBasket,Organic Milk,,53.0
+2020-06-25,GreenBasket,Organic Milk,,52.5
+2020-06-26,GreenBasket,Organic Milk,,53.0
+2020-06-27,GreenBasket,Organic Milk,,53.5
+2020-07-04,GreenBasket,Organic Milk,,53.5
+2020-07-06,GreenBasket,Organic Milk,,54.5
+2020-07-16,GreenBasket,Organic Milk,,55.333333333333336
+2020-07-17,GreenBasket,Organic Milk,,54.666666666666664
+2020-07-25,GreenBasket,Organic Milk,,54.666666666666664
+2020-07-26,GreenBasket,Organic Milk,,54.333333333333336
+2020-08-04,GreenBasket,Organic Milk,,55.0
+2020-08-10,GreenBasket,Organic Milk,,53.5
+2020-08-12,GreenBasket,Organic Milk,,54.0
+2020-08-22,GreenBasket,Organic Milk,,53.5
+2020-08-31,GreenBasket,Organic Milk,,54.0
+2020-09-02,GreenBasket,Organic Milk,,54.5
+2020-09-08,GreenBasket,Organic Milk,,53.5
+2020-09-10,GreenBasket,Organic Milk,,54.8
+2020-09-11,GreenBasket,Organic Milk,,54.6
+2020-09-12,GreenBasket,Organic Milk,,54.4
+2020-09-13,GreenBasket,Organic Milk,,54.2
+2020-10-11,GreenBasket,Organic Milk,,51.0
+2020-10-14,GreenBasket,Organic Milk,,52.5
+2020-10-27,GreenBasket,Organic Milk,,51.0
+2020-11-24,GreenBasket,Organic Milk,,49.4
+2020-11-25,GreenBasket,Organic Milk,,49.8
+2020-11-26,GreenBasket,Organic Milk,,50.2
+2020-11-27,GreenBasket,Organic Milk,,50.6
+2020-12-08,GreenBasket,Organic Milk,,50.0
+2020-12-12,GreenBasket,Organic Milk,,49.0
+2021-01-05,GreenBasket,Organic Milk,,49.5
+2021-01-08,GreenBasket,Organic Milk,,49.0
+2021-01-14,GreenBasket,Organic Milk,,50.0
+2021-01-19,GreenBasket,Organic Milk,,49.5
+2021-01-22,GreenBasket,Organic Milk,,50.0
+2021-02-05,GreenBasket,Organic Milk,,49.0
+2021-02-07,GreenBasket,Organic Milk,,48.5
+2021-02-10,GreenBasket,Organic Milk,,50.5
+2021-02-12,GreenBasket,Organic Milk,,51.0
+2021-02-17,GreenBasket,Organic Milk,,51.5
+2021-02-19,GreenBasket,Organic Milk,,51.0
+2021-02-22,GreenBasket,Organic Milk,,51.0
+2021-03-01,GreenBasket,Organic Milk,,51.0
+2021-03-03,GreenBasket,Organic Milk,,53.0
+2021-03-06,GreenBasket,Organic Milk,,53.0
+2021-03-21,GreenBasket,Organic Milk,,52.0
+2021-03-28,GreenBasket,Organic Milk,,51.0
+2021-04-18,GreenBasket,Organic Milk,,54.5
+2021-04-24,GreenBasket,Organic Milk,,54.0
+2021-05-08,GreenBasket,Organic Milk,,54.333333333333336
+2021-05-09,GreenBasket,Organic Milk,,55.666666666666664
+2021-05-24,GreenBasket,Organic Milk,,57.5
+2021-05-30,GreenBasket,Organic Milk,,54.5
+2021-06-13,GreenBasket,Organic Milk,,57.0
+2021-06-16,GreenBasket,Organic Milk,,57.0
+2021-06-18,GreenBasket,Organic Milk,,57.0
+2021-06-25,GreenBasket,Organic Milk,,57.0
+2021-06-27,GreenBasket,Organic Milk,,56.5
+2021-07-06,GreenBasket,Organic Milk,,57.0
+2021-07-08,GreenBasket,Organic Milk,,57.5
+2021-07-21,GreenBasket,Organic Milk,,57.0
+2021-07-24,GreenBasket,Organic Milk,,56.5
+2021-08-04,GreenBasket,Organic Milk,,55.0
+2021-08-07,GreenBasket,Organic Milk,,56.5
+2021-08-22,GreenBasket,Organic Milk,,54.5
+2021-08-23,GreenBasket,Organic Milk,,55.0
+2021-08-24,GreenBasket,Organic Milk,,55.5
+2021-09-02,GreenBasket,Organic Milk,,57.0
+2021-09-05,GreenBasket,Organic Milk,,54.5
+2021-09-14,GreenBasket,Organic Milk,,56.0
+2021-09-27,GreenBasket,Organic Milk,,54.5
+2021-09-30,GreenBasket,Organic Milk,,53.5
+2021-10-18,GreenBasket,Organic Milk,,54.0
+2021-10-22,GreenBasket,Organic Milk,,54.0
+2021-10-24,GreenBasket,Organic Milk,,52.0
+2021-10-31,GreenBasket,Organic Milk,,51.5
+2021-11-03,GreenBasket,Organic Milk,,51.5
+2021-11-05,GreenBasket,Organic Milk,,54.5
+2021-11-07,GreenBasket,Organic Milk,,53.0
+2021-11-14,GreenBasket,Organic Milk,,52.0
+2021-11-26,GreenBasket,Organic Milk,,52.0
+2021-12-08,GreenBasket,Organic Milk,,51.5
+2021-12-30,GreenBasket,Organic Milk,,52.0
+2019-01-02,GreenBasket,Whole Wheat Bread,,89.5
+2019-01-06,GreenBasket,Whole Wheat Bread,,86.5
+2019-01-14,GreenBasket,Whole Wheat Bread,,86.0
+2019-01-26,GreenBasket,Whole Wheat Bread,,88.0
+2019-01-28,GreenBasket,Whole Wheat Bread,,87.5
+2019-02-07,GreenBasket,Whole Wheat Bread,,88.5
+2019-03-06,GreenBasket,Whole Wheat Bread,,88.5
+2019-03-17,GreenBasket,Whole Wheat Bread,,88.0
+2019-03-21,GreenBasket,Whole Wheat Bread,,90.0
+2019-03-25,GreenBasket,Whole Wheat Bread,,89.5
+2019-03-27,GreenBasket,Whole Wheat Bread,,93.0
+2019-03-29,GreenBasket,Whole Wheat Bread,,95.5
+2019-04-18,GreenBasket,Whole Wheat Bread,,89.0
+2019-05-04,GreenBasket,Whole Wheat Bread,,88.5
+2019-05-14,GreenBasket,Whole Wheat Bread,,90.5
+2019-05-30,GreenBasket,Whole Wheat Bread,,91.0
+2019-06-14,GreenBasket,Whole Wheat Bread,,91.0
+2019-06-17,GreenBasket,Whole Wheat Bread,,89.5
+2019-06-19,GreenBasket,Whole Wheat Bread,,91.0
+2019-07-02,GreenBasket,Whole Wheat Bread,,90.0
+2019-07-06,GreenBasket,Whole Wheat Bread,,90.0
+2019-07-19,GreenBasket,Whole Wheat Bread,,92.0
+2019-07-22,GreenBasket,Whole Wheat Bread,,89.0
+2019-08-01,GreenBasket,Whole Wheat Bread,,91.0
+2019-08-03,GreenBasket,Whole Wheat Bread,,90.5
+2019-08-07,GreenBasket,Whole Wheat Bread,,91.5
+2019-08-14,GreenBasket,Whole Wheat Bread,,90.5
+2019-08-16,GreenBasket,Whole Wheat Bread,,91.0
+2019-08-20,GreenBasket,Whole Wheat Bread,,90.5
+2019-09-02,GreenBasket,Whole Wheat Bread,,89.5
+2019-09-20,GreenBasket,Whole Wheat Bread,,90.0
+2019-09-23,GreenBasket,Whole Wheat Bread,,90.0
+2019-09-26,GreenBasket,Whole Wheat Bread,,91.5
+2019-09-28,GreenBasket,Whole Wheat Bread,,90.5
+2019-10-08,GreenBasket,Whole Wheat Bread,,89.0
+2019-11-15,GreenBasket,Whole Wheat Bread,,54.4
+2019-11-25,GreenBasket,Whole Wheat Bread,,89.0
+2019-11-27,GreenBasket,Whole Wheat Bread,,90.0
+2019-12-04,GreenBasket,Whole Wheat Bread,,90.0
+2019-12-23,GreenBasket,Whole Wheat Bread,,89.33333333333333
+2019-12-24,GreenBasket,Whole Wheat Bread,,89.66666666666667
+2020-01-01,GreenBasket,Whole Wheat Bread,,90.5
+2020-01-13,GreenBasket,Whole Wheat Bread,,89.0
+2020-01-22,GreenBasket,Whole Wheat Bread,,90.5
+2020-02-04,GreenBasket,Whole Wheat Bread,,90.0
+2020-02-12,GreenBasket,Whole Wheat Bread,,91.0
+2020-02-23,GreenBasket,Whole Wheat Bread,,90.0
+2020-03-01,GreenBasket,Whole Wheat Bread,,90.66666666666667
+2020-03-02,GreenBasket,Whole Wheat Bread,,91.33333333333333
+2020-03-11,GreenBasket,Whole Wheat Bread,,91.0
+2020-03-20,GreenBasket,Whole Wheat Bread,,92.0
+2020-04-10,GreenBasket,Whole Wheat Bread,,92.5
+2020-04-18,GreenBasket,Whole Wheat Bread,,93.0
+2020-04-20,GreenBasket,Whole Wheat Bread,,91.5
+2020-05-07,GreenBasket,Whole Wheat Bread,,91.66666666666667
+2020-05-08,GreenBasket,Whole Wheat Bread,,92.33333333333333
+2020-06-01,GreenBasket,Whole Wheat Bread,,93.0
+2020-06-04,GreenBasket,Whole Wheat Bread,,93.0
+2020-06-09,GreenBasket,Whole Wheat Bread,,93.0
+2020-08-03,GreenBasket,Whole Wheat Bread,,92.5
+2020-08-07,GreenBasket,Whole Wheat Bread,,94.0
+2020-08-08,GreenBasket,Whole Wheat Bread,,93.0
+2020-08-11,GreenBasket,Whole Wheat Bread,,91.33333333333333
+2020-08-12,GreenBasket,Whole Wheat Bread,,91.66666666666667
+2020-08-15,GreenBasket,Whole Wheat Bread,,92.0
+2020-08-19,GreenBasket,Whole Wheat Bread,,93.0
+2020-09-02,GreenBasket,Whole Wheat Bread,,93.5
+2020-09-05,GreenBasket,Whole Wheat Bread,,92.0
+2020-09-11,GreenBasket,Whole Wheat Bread,,93.0
+2020-09-20,GreenBasket,Whole Wheat Bread,,268.0
+2020-09-27,GreenBasket,Whole Wheat Bread,,92.0
+2020-10-07,GreenBasket,Whole Wheat Bread,,93.0
+2020-10-29,GreenBasket,Whole Wheat Bread,,94.0
+2020-11-13,GreenBasket,Whole Wheat Bread,,93.5
+2020-11-15,GreenBasket,Whole Wheat Bread,,92.0
+2020-11-18,GreenBasket,Whole Wheat Bread,,92.0
+2020-11-21,GreenBasket,Whole Wheat Bread,,92.0
+2020-11-29,GreenBasket,Whole Wheat Bread,,92.5
+2020-12-07,GreenBasket,Whole Wheat Bread,,92.0
+2020-12-15,GreenBasket,Whole Wheat Bread,,92.5
+2020-12-18,GreenBasket,Whole Wheat Bread,,92.0
+2020-12-22,GreenBasket,Whole Wheat Bread,,93.0
+2020-12-31,GreenBasket,Whole Wheat Bread,,93.5
+2021-01-13,GreenBasket,Whole Wheat Bread,,91.5
+2021-01-28,GreenBasket,Whole Wheat Bread,,93.0
+2021-02-05,GreenBasket,Whole Wheat Bread,,94.33333333333333
+2021-02-06,GreenBasket,Whole Wheat Bread,,93.66666666666667
+2021-02-13,GreenBasket,Whole Wheat Bread,,93.0
+2021-02-15,GreenBasket,Whole Wheat Bread,,91.5
+2021-03-15,GreenBasket,Whole Wheat Bread,,93.0
+2021-03-24,GreenBasket,Whole Wheat Bread,,96.0
+2021-04-20,GreenBasket,Whole Wheat Bread,,94.5
+2021-05-01,GreenBasket,Whole Wheat Bread,,95.0
+2021-05-08,GreenBasket,Whole Wheat Bread,,94.5
+2021-05-26,GreenBasket,Whole Wheat Bread,,96.0
+2021-05-29,GreenBasket,Whole Wheat Bread,,93.5
+2021-06-03,GreenBasket,Whole Wheat Bread,,96.0
+2021-06-10,GreenBasket,Whole Wheat Bread,,95.0
+2021-06-11,GreenBasket,Whole Wheat Bread,,95.0
+2021-06-27,GreenBasket,Whole Wheat Bread,,94.5
+2021-07-24,GreenBasket,Whole Wheat Bread,,94.5
+2021-07-26,GreenBasket,Whole Wheat Bread,,95.0
+2021-08-16,GreenBasket,Whole Wheat Bread,,95.0
+2021-08-26,GreenBasket,Whole Wheat Bread,,96.0
+2021-09-07,GreenBasket,Whole Wheat Bread,,95.5
+2021-09-13,GreenBasket,Whole Wheat Bread,,94.5
+2021-09-26,GreenBasket,Whole Wheat Bread,,102.0
+2021-11-03,GreenBasket,Whole Wheat Bread,,95.5
+2021-11-14,GreenBasket,Whole Wheat Bread,,93.0
+2021-12-27,GreenBasket,Whole Wheat Bread,,95.0

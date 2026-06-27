@@ -1,0 +1,8 @@
+dataset,column,dtype
+demand,date,datetime64[us]
+demand,demand,float64
+demand,sku,str
+demand,supermarket,str
+promotions,promotion_date,datetime64[us]
+promotions,sku,str
+promotions,supermarket,str

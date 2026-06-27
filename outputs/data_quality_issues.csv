@@ -1,0 +1,10 @@
+issue,count,handling
+Duplicate demand rows,0,Keep raw; exact duplicates excluded from modeling if present.
+Duplicate demand keys,0,Aggregate duplicate keys by mean demand if present; none expected.
+Missing demand values,1117,Do not impute silently; flag and exclude from model training.
+Invalid demand dates,0,Flag and exclude invalid dated rows.
+Negative demand,0,"Flag as impossible; clip only in forecasts, not raw data."
+Zero demand days,0,Treat as real signal; inspect as potential stock-out proxy.
+Duplicate promotion rows,0,Keep first unique promotion event if present.
+Invalid promotion dates,0,Flag and exclude invalid promotion events.
+Promotion SKU/store combos not in demand,0,Exclude orphan promotions from feature creation if present.

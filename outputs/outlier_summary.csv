@@ -1,0 +1,10 @@
+supermarket,sku,iqr_low,iqr_high,outlier_days
+DailyNeeds,Free Range Eggs,63.0,79.0,4
+DailyNeeds,Organic Milk,91.5,111.5,16
+DailyNeeds,Whole Wheat Bread,47.5,67.5,5
+FreshMart,Free Range Eggs,51.5,71.5,14
+FreshMart,Organic Milk,86.5,106.5,11
+FreshMart,Whole Wheat Bread,49.5,61.5,44
+GreenBasket,Free Range Eggs,63.5,83.5,8
+GreenBasket,Organic Milk,44.0,60.0,10
+GreenBasket,Whole Wheat Bread,84.0,100.0,15
